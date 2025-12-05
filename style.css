@@ -1,0 +1,194 @@
+/* ------------------------------
+   PALETA E ESTILOS GERAIS
+--------------------------------*/
+:root {
+    --primary: #2a4d69;
+    --primary-light: #4b86b4;
+    --secondary: #adcbe3;
+    --highlight: #f18d9e;
+    --background: #f7f9fc;
+    --text-dark: #1d1d1d;
+    --white: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+header {
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-light)
+    );
+    color: var(--white);
+    padding: 40px 0;
+    box-shadow: 0 4px 12px var(--shadow);
+}
+
+header img {
+    width: 130px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.center-and-space-content {
+    text-align: center;
+    padding: 10px;
+}
+
+/* ------------------------------
+   NAV
+--------------------------------*/
+nav {
+    background-color: var(--white);
+    box-shadow: 0 3px 10px var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 15px 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.15rem;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: var(--primary-light);
+    color: var(--white);
+    box-shadow: 0 2px 8px var(--shadow);
+}
+
+/* ------------------------------
+   SEÇÕES
+--------------------------------*/
+section {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--shadow);
+}
+
+section h2 {
+    color: var(--primary);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+section p {
+    font-size: 1.1rem;
+    margin-top: 15px;
+}
+
+/* Imagens das seções */
+section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 3px 10px var(--shadow);
+}
+
+/* ------------------------------
+   EVENTOS
+--------------------------------*/
+#events strong {
+    font-size: 1.2rem;
+    color: var(--primary-light);
+}
+
+#events time {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+footer h2 {
+    color: var(--secondary);
+    font-size: 1.6rem;
+}
+
+footer a {
+    color: var(--secondary);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--highlight);
+}
+
+footer p:last-child {
+    margin-top: 15px;
+    opacity: 0.85;
+    font-size: 0.95rem;
+}
+
+/* ------------------------------
+   RESPONSIVIDADE
+--------------------------------*/
+@media (max-width: 768px) {
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 1rem;
+        padding: 6px 10px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+}
